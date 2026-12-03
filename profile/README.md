@@ -13,7 +13,7 @@
 Physical AI, robot learning and Sim2Real transfer.<br>
 Train a brain, submit it, and let validators score it on real simulator benchmarks.
 
-[**Website**](https://unidroid.ai)  &nbsp;|&nbsp;  [**Challenges**](https://unidroid.ai/challenges)  &nbsp;|&nbsp;  [**Docs**](https://unidroid.ai/docs)  &nbsp;|&nbsp;  [**Discord**](https://discord.gg/eVXezJKjzc)  &nbsp;|&nbsp;  [**X**](https://x.com/UnidroidAI)
+[**Website**](https://unidroid.ai)  &nbsp;|&nbsp;  [**Challenges**](https://unidroid.ai/challenges)  &nbsp;|&nbsp;  [**Docs**](https://unidroid.ai/docs)  &nbsp;|&nbsp;  [**Discord**](https://discord.gg/t9bffmszS4)  &nbsp;|&nbsp;  [**X**](https://x.com/UnidroidAI)
 
 </div>
 
@@ -84,7 +84,7 @@ registered validator hotkey. The setup guide is in the [docs](https://unidroid.a
 
 ## Community
 
-- Chat with the team and other builders on [Discord](https://discord.gg/eVXezJKjzc).
+- Chat with the team and other builders on [Discord](https://discord.gg/t9bffmszS4).
 - Follow along on [X](https://x.com/UnidroidAI).
 - Found a bug or have an idea? Open an issue in the matching repository.
 
